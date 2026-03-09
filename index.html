@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+</head>
+
+<body>
+
+<h1 id="heading-id">HELLO</h1>
+
+<p id="paragraph-id">
+Lorem ipsum, dolor sit amet consectetur adipisicing elit. Reprehenderit ea odio molestias ut incidunt voluptatem dolore unde ab illum excepturi voluptate consequuntur vel laborum adipisci dolor deserunt exercitationem nulla, omnis molestiae, aliquam accusamus distinctio repellat. Nemo necessitatibus eos veritatis iure odit, iste unde totam ipsa.
+</p>
+
+<button id="button-id" type="submit">Submit Button</button>
+
+<script>
+const heading = document.getElementById("heading-id");
+
+heading.innerText = "this is not heading";
+heading.style.color = "green";
+
+const button = document.getElementById("button-id");
+button.addEventListener("click",function(){
+    button.style.backgroundColor = "white";
+    button.style.color = "black";
+    document.body.style.backgroundColor = "black";
+    document.body.style.color = "white";
+button.disabled = true;
+button.innerText = "Please wait..";
+})
+
+</script>
+
+</body>
+</html>
